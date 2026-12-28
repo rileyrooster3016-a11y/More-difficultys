@@ -1,0 +1,19 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2081",
+        "android": "2.2081",
+        "mac": "2.2081",
+        "ios": "2.2081"
+    },
+    "id": "myname.more_difficulties",
+    "name": "My More Difficulties",
+    "version": "v1.0.0",
+    "developer": "MyName",
+    "description": "Adds custom difficulty faces based on star count.",
+    "resources": {
+        "sprites": [
+            "resources/*.png"
+        ]
+    }
+}
